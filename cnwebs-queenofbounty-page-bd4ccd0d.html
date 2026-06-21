@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>赏金女王 · 知识查询与对照手册</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background: #faf9f7;
+      color: #2c2a28;
+      font-family: 'Georgia', 'Times New Roman', 'Noto Serif SC', serif;
+      line-height: 1.75;
+      font-size: 1.05rem;
+      padding: 2.5rem 1.25rem;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 3rem 2.5rem;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.02);
+      border-radius: 2px;
+    }
+
+    /* 开场短句——引子 */
+    .hero-tag {
+      font-size: 0.85rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #9a8c82;
+      border-bottom: 1px solid #e9e3de;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2rem;
+    }
+    .hero-tag span {
+      background: #ece7e1;
+      padding: 0.15rem 0.9rem;
+      border-radius: 20px;
+      font-size: 0.75rem;
+      color: #4f4843;
+    }
+
+    h1 {
+      font-weight: 400;
+      font-size: 2.4rem;
+      letter-spacing: 1px;
+      color: #1f1b19;
+      margin-bottom: 0.25rem;
+      line-height: 1.2;
+    }
+
+    .subhead {
+      font-size: 1rem;
+      color: #6e645e;
+      margin-bottom: 2rem;
+      font-style: italic;
+    }
+
+    .lead {
+      font-size: 1.1rem;
+      margin-bottom: 1.8rem;
+      color: #34302d;
+      border-left: 3px solid #d4c8be;
+      padding-left: 1.2rem;
+    }
+
+    p {
+      margin-bottom: 1.45rem;
+    }
+
+    a {
+      color: #7d513b;
+      text-decoration: none;
+      border-bottom: 1px dotted #cbb7ab;
+      transition: border 0.2s, background 0.15s;
+    }
+    a:hover {
+      border-bottom: 1px solid #7d513b;
+      background: #f4ede8;
+    }
+
+    /* 承接段落——日常查询场景 */
+    .scene-box {
+      background: #f7f3ef;
+      padding: 1.75rem 2rem;
+      margin: 2rem 0 1.8rem 0;
+      border-radius: 2px;
+    }
+    .scene-box p:last-child {
+      margin-bottom: 0;
+    }
+    .scene-box strong {
+      font-weight: 600;
+      color: #4d3f37;
+    }
+
+    /* 特点列表 – 克制的卡片式 */
+    .feature-list {
+      list-style: none;
+      margin: 2rem 0 2.2rem 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 1.1rem;
+    }
+    .feature-list li {
+      background: #ffffff;
+      border: 1px solid #e7e0d9;
+      padding: 1.2rem 1.6rem;
+      border-radius: 2px;
+      transition: box-shadow 0.15s;
+      display: flex;
+      align-items: baseline;
+      gap: 0.75rem;
+    }
+    .feature-list li:hover {
+      box-shadow: 0 2px 8px rgba(0,0,0,0.02);
+    }
+    .feature-marker {
+      font-family: 'Courier New', monospace;
+      color: #b29e8e;
+      font-size: 1.2rem;
+      min-width: 1.8rem;
+    }
+    .feature-list li p {
+      margin: 0;
+      font-size: 0.98rem;
+    }
+    .feature-list li p strong {
+      font-weight: 600;
+      color: #3d322c;
+    }
+
+    /* FAQ 摘要 (温和结尾) */
+    .faq-mini {
+      border-top: 1px solid #e7dfd8;
+      padding-top: 1.8rem;
+      margin-top: 1.8rem;
+    }
+    .faq-mini details {
+      margin-bottom: 0.75rem;
+      border-left: 2px solid #ddd3ca;
+      padding-left: 1rem;
+    }
+    .faq-mini summary {
+      cursor: pointer;
+      font-weight: 500;
+      color: #3f3530;
+      padding: 0.3rem 0;
+      font-size: 1rem;
+      list-style: none;
+      display: flex;
+      align-items: center;
+    }
+    .faq-mini summary::before {
+      content: "▹";
+      color: #b29e8e;
+      margin-right: 0.5rem;
+      font-size: 1rem;
+    }
+    .faq-mini details[open] summary::before {
+      content: "▿";
+    }
+    .faq-mini details p {
+      margin: 0.6rem 0 0.2rem 0.2rem;
+      font-size: 0.95rem;
+      color: #4e4540;
+    }
+
+    .footer-note {
+      margin-top: 2.8rem;
+      font-size: 0.85rem;
+      color: #8f847b;
+      text-align: center;
+      border-top: 1px solid #ede7e1;
+      padding-top: 1.8rem;
+    }
+
+    /* 响应式微调 */
+    @media (max-width: 580px) {
+      body { padding: 1rem 0.75rem; }
+      .container { padding: 2rem 1.25rem; }
+      h1 { font-size: 1.9rem; }
+      .feature-list li { padding: 1rem 1.2rem; flex-wrap: wrap; }
+      .scene-box { padding: 1.25rem 1.2rem; }
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <div class="hero-tag"><span>参考笔记</span> · 日常查询</div>
+  <h1>赏金女王</h1>
+  <div class="subhead">一份偏向对照与延伸阅读的记录</div>
+
+  <p class="lead">
+    搜索、对比、随手记——这是许多人在初次接触“赏金女王”时反复出现的三个动作。下文将围绕常见的查询节点、信息对照以及阅读延伸，整理一份平实的背景梳理。
+  </p>
+
+  <!-- 承接段落：查询与对照场景 -->
+  <div class="scene-box">
+    <p><strong>日常查询的两种路径。</strong> 当你输入“赏金女王”这一关键词，通常会出现两类检索目标：一类指向游戏角色、剧情设定或同人作品中的虚构形象；另一类则与平台、活动、品牌命名相关。多数人会在浏览器中同时打开三四个标签页，来回对照描述、背景和出处。以下整理的内容，正是基于这种对照习惯展开的——不评价、不夸大，只提供可核对的线索与上下文。</p>
+    <p>如果你正在查找关于 <a href="https://cnwebs-queenofbounty.com">赏金女王</a> 的更完整信息，建议将本文作为索引式的速览，再通过链接进入对应页面做进一步核实。</p>
+  </div>
+
+  <!-- 特点列表：从对照与延伸阅读角度 -->
+  <ul class="feature-list">
+    <li>
+      <span class="feature-marker">01</span>
+      <p><strong>出处的多义性</strong> —— “赏金女王”在中文网络环境中至少对应三种不同出处：文学设定、游戏NPC、以及品牌/活动名称。对照时需留意语境，避免混淆。</p>
+    </li>
+    <li>
+      <span class="feature-marker">02</span>
+      <p><strong>可延伸的叙事母题</strong> —— 赏金、女王、悬赏令、西部或奇幻背景——这些元素经常出现在同一主题的不同作品里。延伸阅读时不妨留意叙事结构上的相似与差异。</p>
+    </li>
+    <li>
+      <span class="feature-marker">03</span>
+      <p><strong>平台收录的差异性</strong> —— 不同百科、社区或资源站对“赏金女王”的词条长度、引用来源、更新频率差别很大。建议至少交叉比对其中的描述与参考文献。</p>
+    </li>
+    <li>
+      <span class="feature-marker">04</span>
+      <p><strong>关联词与检索扩展</strong> —— 在搜索引擎中尝试组合“赏金女王 + 角色设定”“赏金女王 + 剧情解析”或“赏金女王 + 评价”，往往能获得比单一关键词更聚焦的结果。</p>
+    </li>
+  </ul>
+
+  <!-- FAQ 摘要（温和结尾） -->
+  <div class="faq-mini">
+    <details>
+      <summary>“赏金女王”是特定作品里的固定角色吗？</summary>
+      <p>不完全是。它更像一个标签式称呼，在多部作品、不同语境下均有出现。建议根据你见到的具体描述（如世界观、技能、服饰细节）来定位具体出处。</p>
+    </details>
+    <details>
+      <summary>延伸阅读时有哪些值得关注的线索？</summary>
+      <p>可以留意标题或简介中是否包含“赏金女王”与其他词（如“传说”“悬赏”“王冠”）的组合。有时候一个不起眼的同人条目或活动页面反而包含更完整的设定说明。</p>
+    </details>
+    <details>
+      <summary>本文提到的链接是否代表唯一来源？</summary>
+      <p>不是。本文提供的 <a href="https://cnwebs-queenofbounty.com">赏金女王</a> 链接仅作为一处参考锚点，便于你快速进入一个相对集中的信息页面。实际查询仍建议多方对比。</p>
+    </details>
+  </div>
+
+  <div class="footer-note">
+    基于日常查询与对照习惯整理 · 内容保持克制，仅作索引参考
+  </div>
+
+</div>
+</body>
+</html>
